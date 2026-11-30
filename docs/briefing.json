@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "regime": "NORMAL",
   "vix": 16.3,
   "ticker": "XLF",
@@ -12,16 +12,16 @@
     "PPO": "BUY XLK"
   },
   "abstain_reason": null,
-  "news_sentiment": 0.0,
-  "news_headline": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
+  "news_sentiment": 0.067,
+  "news_headline": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
   "rsi": 49.0,
   "rel_strength": -0.063,
   "political_note": null,
   "ghost_alpha": 0.0,
   "why_trace": [
     "Ensemble agreement: 1/3 agents on XLF",
-    "News sentiment for XLF: +0.00",
-    "Options PCR (SPY): 1.16 [NEUTRAL]",
+    "News sentiment for XLF: +0.07",
+    "Options PCR (SPY): 1.10 [NEUTRAL]",
     "repo: algo-system prefers XLV",
     "repo: equity-analyzer momentum+rel-strength positive",
     "modifier: only 1/3 agents chose XLF (minority view) \u2192 -10",
@@ -32,7 +32,7 @@
     "rl_source": "LIVE",
     "market_data": "LIVE",
     "news": "LEXICON",
-    "generated_utc": "2026-11-27 20:30 UTC",
+    "generated_utc": "2026-11-30 14:00 UTC",
     "vix_ts": "CONTANGO"
   },
   "repo_detail": {
@@ -43,7 +43,7 @@
       "rel": 0.0572
     },
     "algo_system": {
-      "score": 0.467,
+      "score": 0.484,
       "eligible": true
     },
     "algo_top_pick": "XLV",
@@ -59,12 +59,6 @@
         "mom": 0.0039,
         "sharpe": 1.48,
         "rel": 0.0572
-      },
-      "XLE": {
-        "rsi": 50.2,
-        "mom": -0.1025,
-        "sharpe": 1.0,
-        "rel": -0.0491
       },
       "XLV": {
         "rsi": 48.9,
@@ -118,47 +112,43 @@
     "algo_all": {
       "by_sector": {
         "XLK": {
-          "score": -0.843,
+          "score": -0.771,
           "eligible": false
         },
         "XLF": {
-          "score": 0.467,
-          "eligible": true
-        },
-        "XLE": {
-          "score": 0.312,
+          "score": 0.484,
           "eligible": true
         },
         "XLV": {
-          "score": 1.425,
+          "score": 1.402,
           "eligible": true
         },
         "XLY": {
-          "score": -0.048,
+          "score": -0.019,
           "eligible": false
         },
         "XLP": {
-          "score": 0.254,
+          "score": 0.263,
           "eligible": true
         },
         "XLI": {
-          "score": -0.707,
+          "score": -0.649,
           "eligible": false
         },
         "XLB": {
-          "score": 0.032,
+          "score": 0.063,
           "eligible": false
         },
         "XLRE": {
-          "score": 0.087,
+          "score": 0.114,
           "eligible": false
         },
         "XLU": {
-          "score": -0.203,
+          "score": -0.17,
           "eligible": false
         },
         "XLC": {
-          "score": -0.775,
+          "score": -0.717,
           "eligible": false
         }
       },
@@ -171,8 +161,8 @@
       "pressured": []
     },
     "fomc_sentiment": {
-      "pmsi": 0.216,
-      "regime": "BULLISH"
+      "pmsi": -0.026,
+      "regime": "NEUTRAL"
     },
     "agreement": {
       "agree": 1,
@@ -213,7 +203,7 @@
       "score": 88.0,
       "rationale": [
         "RL ensemble pick (40.0% confidence)",
-        "algo-system eligible (score +0.47)",
+        "algo-system eligible (score +0.48)",
         "outperforming SPY +5.7%"
       ],
       "suggested_pct": 28.0,
@@ -223,73 +213,10 @@
         "mom": 0.0039,
         "sharpe": 1.48,
         "rel": 0.0572,
-        "algo_score": 0.467,
-        "news": 0.0
+        "algo_score": 0.484,
+        "news": 0.067
       },
       "kelly_pct": 32.4
-    },
-    {
-      "ticker": "BTC-USD",
-      "name": "Bitcoin",
-      "asset_type": "crypto",
-      "conviction": "SPECULATIVE",
-      "score": 48.0,
-      "rationale": [
-        "-1.3% 24h  |  +1.6% 7d",
-        "oversold bounce setup"
-      ],
-      "suggested_pct": 3.0,
-      "suggested_dollar": null,
-      "signal_summary": {
-        "rsi": 25.3,
-        "mom_7d": 1.59,
-        "change_24h": -1.26,
-        "signal": "OVERSOLD_BOUNCE"
-      },
-      "kelly_pct": 17.5
-    },
-    {
-      "ticker": "ETH-USD",
-      "name": "Ethereum",
-      "asset_type": "crypto",
-      "conviction": "SPECULATIVE",
-      "score": 48.0,
-      "rationale": [
-        "-1.3% 24h  |  +2.8% 7d",
-        "oversold bounce setup"
-      ],
-      "suggested_pct": 3.0,
-      "suggested_dollar": null,
-      "signal_summary": {
-        "rsi": 29.2,
-        "mom_7d": 2.84,
-        "change_24h": -1.33,
-        "signal": "OVERSOLD_BOUNCE"
-      },
-      "kelly_pct": 17.5
-    },
-    {
-      "ticker": "XLV",
-      "name": "Health Care",
-      "asset_type": "sector",
-      "conviction": "LOW",
-      "score": 44.0,
-      "rationale": [
-        "algo-system eligible (score +1.43)",
-        "outperforming SPY +5.4%",
-        "news bullish (+0.50)"
-      ],
-      "suggested_pct": 9.0,
-      "suggested_dollar": null,
-      "signal_summary": {
-        "rsi": 48.9,
-        "mom": 0.0009,
-        "sharpe": 2.34,
-        "rel": 0.0542,
-        "algo_score": 1.425,
-        "news": 0.5
-      },
-      "kelly_pct": 3.8
     },
     {
       "ticker": "TLT",
@@ -309,6 +236,28 @@
         "signal": "BULLISH"
       },
       "kelly_pct": 15.6
+    },
+    {
+      "ticker": "XLV",
+      "name": "Health Care",
+      "asset_type": "sector",
+      "conviction": "LOW",
+      "score": 36.0,
+      "rationale": [
+        "algo-system eligible (score +1.40)",
+        "outperforming SPY +5.4%"
+      ],
+      "suggested_pct": 9.0,
+      "suggested_dollar": null,
+      "signal_summary": {
+        "rsi": 48.9,
+        "mom": 0.0009,
+        "sharpe": 2.34,
+        "rel": 0.0542,
+        "algo_score": 1.402,
+        "news": 0.0
+      },
+      "kelly_pct": 3.8
     }
   ],
   "crypto_signals": {
@@ -316,24 +265,24 @@
       "ticker": "BTC-USD",
       "name": "Bitcoin",
       "type": "crypto",
-      "price": 59730.97,
-      "change_24h_pct": -1.26,
-      "mom_7d_pct": 1.59,
-      "rsi": 25.3,
-      "vol_7d_pct": 1.64,
-      "signal": "OVERSOLD_BOUNCE",
+      "price": 59014.58,
+      "change_24h_pct": -1.58,
+      "mom_7d_pct": -3.59,
+      "rsi": 28.4,
+      "vol_7d_pct": 1.33,
+      "signal": "BEARISH",
       "max_alloc_pct": 5.0
     },
     "ETH-USD": {
       "ticker": "ETH-USD",
       "name": "Ethereum",
       "type": "crypto",
-      "price": 1665.36,
-      "change_24h_pct": -1.33,
-      "mom_7d_pct": 2.84,
-      "rsi": 29.2,
-      "vol_7d_pct": 2.06,
-      "signal": "OVERSOLD_BOUNCE",
+      "price": 1633.51,
+      "change_24h_pct": -1.28,
+      "mom_7d_pct": -4.41,
+      "rsi": 28.9,
+      "vol_7d_pct": 1.03,
+      "signal": "BEARISH",
       "max_alloc_pct": 5.0
     },
     "GLD": {
@@ -376,14 +325,14 @@
   "macro": {
     "yield_curve": {
       "ten_yr": 4.936,
-      "two_yr": 4.153,
+      "two_yr": 4.162,
       "rate_label": "13w T-bill",
-      "spread": 0.783,
+      "spread": 0.774,
       "inverted": false,
       "signal": "NORMAL"
     },
     "dollar": {
-      "dxy": 104.04,
+      "dxy": 104.38,
       "dxy_change": 0.35,
       "signal": "STRONG USD"
     },
@@ -391,8 +340,8 @@
       "vix": 23.8,
       "vix3m": 23.8,
       "vix9d": 24.1,
-      "ratio": 1.0,
-      "near_ratio": 1.012,
+      "ratio": 0.999,
+      "near_ratio": 1.013,
       "ts_regime": "CONTANGO",
       "ts_signal": "\ud83d\udfe1 Normal contango \u2014 proceed with base regime",
       "event_risk": false
@@ -422,7 +371,7 @@
       "raw_factors": {
         "fwd_pe": 17.997564,
         "pb": -112.5646,
-        "div_yield": 2.35,
+        "div_yield": 2.37,
         "fcf_yield": 0.03429353162498039,
         "roe": null,
         "margin": 0.15666,
@@ -430,10 +379,10 @@
         "earnings_surprise": null,
         "mom_12_1": null,
         "mom_6m": null,
-        "rel_spy": 0.42398859336867456,
+        "rel_spy": 0.42398867141175,
         "rsi": 50.68824867418072,
         "high_52w_prox": 0.9720261291773272,
-        "vol_90d": 0.22306363015119415
+        "vol_90d": 0.22306363015119407
       },
       "rationale": [
         "Near 52-week high (97.2%) \u2014 breakout zone",
@@ -463,7 +412,7 @@
       "raw_factors": {
         "fwd_pe": 20.699879,
         "pb": -581.52264,
-        "div_yield": 2.72,
+        "div_yield": 2.73,
         "fcf_yield": 0.028424230458211616,
         "roe": null,
         "margin": 0.32377,
@@ -471,7 +420,7 @@
         "earnings_surprise": null,
         "mom_12_1": null,
         "mom_6m": null,
-        "rel_spy": 0.07281998602969397,
+        "rel_spy": 0.07282006407276942,
         "rsi": 58.664770646698074,
         "high_52w_prox": 0.9968959263392857,
         "vol_90d": 0.2307340674180543
@@ -504,7 +453,7 @@
       "raw_factors": {
         "fwd_pe": 18.57041,
         "pb": -20.702154,
-        "div_yield": 2.12,
+        "div_yield": 2.11,
         "fcf_yield": 0.04950423930780974,
         "roe": null,
         "margin": 0.072519995,
@@ -512,7 +461,7 @@
         "earnings_surprise": null,
         "mom_12_1": null,
         "mom_6m": null,
-        "rel_spy": 0.18773863001355962,
+        "rel_spy": 0.18773870805663506,
         "rsi": 63.845628028154024,
         "high_52w_prox": 1.0,
         "vol_90d": 0.3056955842662254
@@ -545,7 +494,7 @@
       "raw_factors": {
         "fwd_pe": 28.796747,
         "pb": 86.13716,
-        "div_yield": 0.53,
+        "div_yield": 0.52,
         "fcf_yield": 0.028619821218478177,
         "roe": 2.31366,
         "margin": 0.46732,
@@ -553,10 +502,10 @@
         "earnings_surprise": null,
         "mom_12_1": null,
         "mom_6m": null,
-        "rel_spy": 0.3859918861985884,
+        "rel_spy": 0.3859919642416638,
         "rsi": 56.938501484537326,
         "high_52w_prox": 0.9914967432279765,
-        "vol_90d": 0.2218555296589874
+        "vol_90d": 0.22185552965898753
       },
       "rationale": [
         "High quality: ROE 231.4%",
@@ -585,9 +534,9 @@
       "conviction_tagline": "Technical + Low-Vol strength in Financials",
       "factor_regime": "NORMAL",
       "raw_factors": {
-        "fwd_pe": 25.061258,
+        "fwd_pe": 25.072699,
         "pb": 22.411436,
-        "div_yield": 0.74,
+        "div_yield": 0.73,
         "fcf_yield": 0.026181010721689643,
         "roe": 0.63507,
         "margin": 0.51203996,
@@ -595,10 +544,10 @@
         "earnings_surprise": null,
         "mom_12_1": null,
         "mom_6m": null,
-        "rel_spy": 0.37077082722644683,
+        "rel_spy": 0.3707709052695223,
         "rsi": 55.627829544439216,
         "high_52w_prox": 0.9857642938855719,
-        "vol_90d": 0.2132519324384094
+        "vol_90d": 0.21325196665312662
       },
       "rationale": [
         "High quality: ROE 63.5%",
@@ -627,9 +576,9 @@
       "conviction_tagline": "Quality breakout \u2014 strong fundamentals + technical timing",
       "factor_regime": "NORMAL",
       "raw_factors": {
-        "fwd_pe": 12.859804,
+        "fwd_pe": 12.875086,
         "pb": 2.1332247,
-        "div_yield": 3.38,
+        "div_yield": 3.35,
         "fcf_yield": 0.06283623665052707,
         "roe": 0.13853,
         "margin": 0.11923,
@@ -637,10 +586,10 @@
         "earnings_surprise": null,
         "mom_12_1": null,
         "mom_6m": null,
-        "rel_spy": 0.19777870520125196,
+        "rel_spy": 0.19777888035696356,
         "rsi": 52.33843285122596,
         "high_52w_prox": 0.9095372793650136,
-        "vol_90d": 0.24580357566704794
+        "vol_90d": 0.24580359126305987
       },
       "rationale": [
         "RSI 52 \u2014 ideal entry zone",
@@ -669,7 +618,7 @@
       "raw_factors": {
         "fwd_pe": 27.563646,
         "pb": 11.212156,
-        "div_yield": 2.17,
+        "div_yield": 2.18,
         "fcf_yield": 0.010379344090303399,
         "roe": 0.40592998,
         "margin": 0.28654,
@@ -677,7 +626,7 @@
         "earnings_surprise": null,
         "mom_12_1": null,
         "mom_6m": null,
-        "rel_spy": 0.2889658223972925,
+        "rel_spy": 0.28896590044036796,
         "rsi": 57.56780769922079,
         "high_52w_prox": 0.9790912569273681,
         "vol_90d": 0.1878418947248278
@@ -709,9 +658,9 @@
       "conviction_tagline": "Quality at a Reasonable Price (QARP)",
       "factor_regime": "NORMAL",
       "raw_factors": {
-        "fwd_pe": 10.753857,
+        "fwd_pe": 10.979291,
         "pb": 3.1244886,
-        "div_yield": 1.03,
+        "div_yield": 0.97,
         "fcf_yield": 0.08242608997181963,
         "roe": 0.27259,
         "margin": 0.34729,
@@ -719,10 +668,10 @@
         "earnings_surprise": null,
         "mom_12_1": null,
         "mom_6m": null,
-        "rel_spy": 0.027419440196844613,
+        "rel_spy": 0.02741951823992006,
         "rsi": 36.81420701211672,
         "high_52w_prox": 0.8215092908190154,
-        "vol_90d": 0.48760136484329786
+        "vol_90d": 0.4876013648432973
       },
       "rationale": [
         "High quality: ROE 27.3%",
@@ -736,24 +685,24 @@
   "equity_alpha_exit_alerts": [],
   "options_signals": {
     "SPY": {
-      "pcr": 1.159,
+      "pcr": 1.1,
       "signal": "NEUTRAL",
-      "interpretation": "PCR 1.16 \u2014 balanced options positioning"
+      "interpretation": "PCR 1.10 \u2014 balanced options positioning"
     },
     "QQQ": {
-      "pcr": 2.001,
+      "pcr": 1.308,
       "signal": "FEARFUL",
-      "interpretation": "PCR 2.00 \u2014 elevated put buying (fear/hedging)"
+      "interpretation": "PCR 1.31 \u2014 elevated put buying (fear/hedging)"
     }
   },
   "social_sentiment": {
     "BRK-B": {
       "ticker": "BRK-B",
-      "bullish": 8,
+      "bullish": 6,
       "bearish": 4,
-      "total_tagged": 12,
-      "score": 0.333,
-      "signal": "BULLISH"
+      "total_tagged": 10,
+      "score": 0.2,
+      "signal": "NEUTRAL"
     },
     "JPM": {
       "ticker": "JPM",
@@ -765,32 +714,32 @@
     },
     "V": {
       "ticker": "V",
-      "bullish": 3,
+      "bullish": 5,
       "bearish": 0,
-      "total_tagged": 3,
+      "total_tagged": 5,
       "score": 1.0,
       "signal": "BULLISH"
     }
   },
   "alpaca_paper": {
-    "equity": 99965.09,
+    "equity": 99965.29,
     "cash": 99891.26,
-    "daily_pnl": 1.58,
+    "daily_pnl": 0.24,
     "daily_pnl_pct": 0.0,
     "positions": [
       {
         "symbol": "QQQ",
         "qty": "0.054262303",
-        "current_price": "650.4",
-        "unrealized_pl": "-4.707797",
-        "unrealized_plpc": "-0.11769"
+        "current_price": "653.52",
+        "unrealized_pl": "-4.538499",
+        "unrealized_plpc": "-0.11346"
       },
       {
         "symbol": "SPY",
         "qty": "0.052815181",
-        "current_price": "729.63",
-        "unrealized_pl": "-1.464459",
-        "unrealized_plpc": "-0.03661"
+        "current_price": "730.18",
+        "unrealized_pl": "-1.435411",
+        "unrealized_plpc": "-0.03589"
       }
     ],
     "account_status": "ACTIVE"
