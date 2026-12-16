@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "regime": "NORMAL",
   "vix": 16.3,
   "ticker": "XLF",
@@ -12,20 +12,20 @@
     "PPO": "BUY XLK"
   },
   "abstain_reason": null,
-  "news_sentiment": 0.0,
-  "news_headline": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+  "news_sentiment": -0.167,
+  "news_headline": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
   "rsi": 49.0,
   "rel_strength": -0.063,
   "political_note": null,
   "ghost_alpha": 0.0,
   "why_trace": [
     "Ensemble agreement: 1/3 agents on XLF",
-    "News sentiment for XLF: +0.00",
-    "Options PCR (SPY): 0.38 [COMPLACENT]",
+    "News sentiment for XLF: -0.17",
+    "Options PCR (SPY): 1.15 [NEUTRAL]",
     "repo: algo-system prefers XLV",
     "repo: equity-analyzer momentum/rel weak",
     "modifier: only 1/3 agents chose XLF (minority view) \u2192 -10",
-    "modifier: PCR 0.38 complacent call positioning \u2192 -3",
+    "modifier: mildly negative news (-0.17) \u2192 -3",
     "modifier: 0/2 repos corroborated XLF (no cross-strategy support) \u2192 -12",
     "[GRPO] negative modifiers scaled to cap \u221220"
   ],
@@ -34,123 +34,123 @@
     "rl_source": "LIVE",
     "market_data": "LIVE",
     "news": "LEXICON",
-    "generated_utc": "2026-12-15 20:30 UTC",
+    "generated_utc": "2026-12-16 14:00 UTC",
     "vix_ts": "CONTANGO"
   },
   "repo_detail": {
     "equity_analyzer": {
-      "rsi": 25.0,
-      "mom": -0.0884,
-      "sharpe": -0.15,
-      "rel": -0.0244
+      "rsi": 24.1,
+      "mom": -0.0923,
+      "sharpe": -0.2,
+      "rel": -0.0229
     },
     "algo_system": {
-      "score": 0.361,
+      "score": 0.368,
       "eligible": false
     },
     "algo_top_pick": "XLV",
     "tech_all": {
       "XLK": {
-        "rsi": 45.2,
-        "mom": -0.0699,
-        "sharpe": -0.91,
-        "rel": -0.0059
+        "rsi": 43.9,
+        "mom": -0.0774,
+        "sharpe": -0.96,
+        "rel": -0.008
       },
       "XLF": {
-        "rsi": 25.0,
-        "mom": -0.0884,
-        "sharpe": -0.15,
-        "rel": -0.0244
+        "rsi": 24.1,
+        "mom": -0.0923,
+        "sharpe": -0.2,
+        "rel": -0.0229
       },
       "XLE": {
-        "rsi": 33.9,
-        "mom": -0.1047,
-        "sharpe": 0.48,
-        "rel": -0.0407
+        "rsi": 33.7,
+        "mom": -0.1057,
+        "sharpe": 0.47,
+        "rel": -0.0362
       },
       "XLV": {
-        "rsi": 30.5,
-        "mom": -0.0605,
-        "sharpe": 1.66,
-        "rel": 0.0034
+        "rsi": 29.6,
+        "mom": -0.0638,
+        "sharpe": 1.62,
+        "rel": 0.0056
       },
       "XLY": {
-        "rsi": 37.3,
-        "mom": -0.0325,
-        "sharpe": -0.18,
-        "rel": 0.0315
+        "rsi": 35.5,
+        "mom": -0.038,
+        "sharpe": -0.23,
+        "rel": 0.0314
       },
       "XLI": {
-        "rsi": 47.1,
-        "mom": -0.0345,
-        "sharpe": -1.05,
-        "rel": 0.0295
+        "rsi": 45.9,
+        "mom": -0.0391,
+        "sharpe": -1.09,
+        "rel": 0.0304
       },
       "XLB": {
-        "rsi": 39.8,
-        "mom": -0.0628,
-        "sharpe": -0.74,
-        "rel": 0.0012
+        "rsi": 38.8,
+        "mom": -0.0674,
+        "sharpe": -0.79,
+        "rel": 0.002
       },
       "XLRE": {
-        "rsi": 52.6,
-        "mom": -0.0136,
-        "sharpe": -0.13,
-        "rel": 0.0504
+        "rsi": 50.7,
+        "mom": -0.0167,
+        "sharpe": -0.17,
+        "rel": 0.0527
       },
       "XLU": {
-        "rsi": 35.5,
-        "mom": -0.0488,
-        "sharpe": -0.67,
-        "rel": 0.0151
+        "rsi": 35.0,
+        "mom": -0.0505,
+        "sharpe": -0.7,
+        "rel": 0.0189
       },
       "XLC": {
-        "rsi": 61.0,
-        "mom": 0.0169,
-        "sharpe": -0.14,
-        "rel": 0.0809
+        "rsi": 59.0,
+        "mom": 0.0111,
+        "sharpe": -0.19,
+        "rel": 0.0806
       }
     },
     "algo_all": {
       "by_sector": {
         "XLK": {
-          "score": -1.251,
+          "score": -1.262,
           "eligible": false
         },
         "XLF": {
-          "score": 0.361,
+          "score": 0.368,
           "eligible": false
         },
         "XLE": {
-          "score": 0.011,
+          "score": 0.022,
           "eligible": false
         },
         "XLV": {
-          "score": 1.555,
+          "score": 1.556,
           "eligible": true
         },
         "XLY": {
-          "score": 0.525,
+          "score": 0.529,
           "eligible": false
         },
         "XLI": {
-          "score": -0.651,
+          "score": -0.658,
           "eligible": false
         },
         "XLB": {
-          "score": -0.244,
+          "score": -0.254,
           "eligible": false
         },
         "XLRE": {
-          "score": 0.027,
+          "score": 0.038,
           "eligible": true
         },
         "XLU": {
-          "score": 0.278,
+          "score": 0.285,
           "eligible": false
         },
         "XLC": {
-          "score": -0.611,
+          "score": -0.624,
           "eligible": false
         }
       },
@@ -163,8 +163,8 @@
       "pressured": []
     },
     "fomc_sentiment": {
-      "pmsi": 0.191,
-      "regime": "BULLISH"
+      "pmsi": -0.05,
+      "regime": "NEUTRAL"
     },
     "agreement": {
       "agree": 0,
@@ -208,14 +208,14 @@
       "conviction": "LOW",
       "score": 40.0,
       "rationale": [
-        "-0.0% 24h  |  +2.2% 7d"
+        "-0.0% 24h  |  +2.3% 7d"
       ],
       "suggested_pct": 7.0,
       "suggested_dollar": null,
       "signal_summary": {
-        "rsi": 58.9,
-        "mom_7d": 2.23,
-        "change_24h": -0.04,
+        "rsi": 59.1,
+        "mom_7d": 2.26,
+        "change_24h": -0.01,
         "signal": "BULLISH"
       },
       "kelly_pct": 15.6
@@ -226,11 +226,11 @@
       "ticker": "BTC-USD",
       "name": "Bitcoin",
       "type": "crypto",
-      "price": 45372.24,
-      "change_24h_pct": -0.71,
-      "mom_7d_pct": -4.07,
-      "rsi": 26.8,
-      "vol_7d_pct": 4.27,
+      "price": 43811.87,
+      "change_24h_pct": -0.96,
+      "mom_7d_pct": -13.11,
+      "rsi": 26.1,
+      "vol_7d_pct": 2.94,
       "signal": "BEARISH",
       "max_alloc_pct": 5.0
     },
@@ -238,34 +238,34 @@
       "ticker": "ETH-USD",
       "name": "Ethereum",
       "type": "crypto",
-      "price": 1406.13,
-      "change_24h_pct": 1.64,
-      "mom_7d_pct": -1.59,
-      "rsi": 32.6,
-      "vol_7d_pct": 3.8,
-      "signal": "NEUTRAL",
+      "price": 1370.11,
+      "change_24h_pct": -0.69,
+      "mom_7d_pct": -9.24,
+      "rsi": 30.6,
+      "vol_7d_pct": 2.58,
+      "signal": "BEARISH",
       "max_alloc_pct": 5.0
     },
     "GLD": {
       "ticker": "GLD",
       "name": "Gold ETF",
       "type": "macro",
-      "price": 339.98,
-      "change_24h_pct": 1.38,
-      "mom_7d_pct": -2.0,
-      "rsi": 60.9,
-      "vol_7d_pct": 2.14,
-      "signal": "NEUTRAL",
+      "price": 339.13,
+      "change_24h_pct": 1.12,
+      "mom_7d_pct": -2.24,
+      "rsi": 60.4,
+      "vol_7d_pct": 2.11,
+      "signal": "BEARISH",
       "max_alloc_pct": 15.0
     },
     "TLT": {
       "ticker": "TLT",
       "name": "20Y Treasuries",
       "type": "macro",
-      "price": 82.31,
-      "change_24h_pct": -0.04,
-      "mom_7d_pct": 2.23,
-      "rsi": 58.9,
+      "price": 82.33,
+      "change_24h_pct": -0.01,
+      "mom_7d_pct": 2.26,
+      "rsi": 59.1,
       "vol_7d_pct": 0.42,
       "signal": "BULLISH",
       "max_alloc_pct": 15.0
@@ -274,35 +274,35 @@
       "ticker": "QQQ",
       "name": "Nasdaq 100",
       "type": "macro",
-      "price": 631.24,
-      "change_24h_pct": -0.09,
-      "mom_7d_pct": -3.54,
-      "rsi": 47.3,
-      "vol_7d_pct": 1.62,
+      "price": 626.53,
+      "change_24h_pct": -0.83,
+      "mom_7d_pct": -4.26,
+      "rsi": 45.6,
+      "vol_7d_pct": 1.61,
       "signal": "BEARISH",
       "max_alloc_pct": 15.0
     }
   },
   "macro": {
     "yield_curve": {
-      "ten_yr": 4.839,
+      "ten_yr": 4.877,
       "two_yr": 4.272,
       "rate_label": "13w T-bill",
-      "spread": 0.567,
+      "spread": 0.605,
       "inverted": false,
       "signal": "NORMAL"
     },
     "dollar": {
-      "dxy": 105.72,
-      "dxy_change": -0.19,
+      "dxy": 106.26,
+      "dxy_change": 0.51,
       "signal": "STRONG USD"
     },
     "vix_term_structure": {
-      "vix": 24.4,
-      "vix3m": 25.0,
-      "vix9d": 24.6,
-      "ratio": 0.972,
-      "near_ratio": 1.009,
+      "vix": 24.5,
+      "vix3m": 25.8,
+      "vix9d": 26.0,
+      "ratio": 0.947,
+      "near_ratio": 1.065,
       "ts_regime": "CONTANGO",
       "ts_signal": "\ud83d\udfe1 Normal contango \u2014 proceed with base regime",
       "event_risk": false
@@ -314,125 +314,41 @@
   "portfolio_snap": {},
   "equity_alpha_picks": [
     {
-      "ticker": "KO",
-      "name": "Coca-Cola",
-      "sector_etf": "XLP",
-      "sector_name": "Consumer Staples",
+      "ticker": "MCD",
+      "name": "McDonald's",
+      "sector_etf": "XLY",
+      "sector_name": "Consumer Discr.",
       "conviction": "MEDIUM",
-      "composite_score": 68.3,
+      "composite_score": 63.7,
       "factor_scores": {
-        "value": 30.3,
-        "quality": 73.3,
-        "momentum": 71.4,
-        "technical": 92.9,
-        "low_vol": 85.7
+        "value": 60.9,
+        "quality": 65.0,
+        "momentum": 41.7,
+        "technical": 92.2,
+        "low_vol": 88.9
       },
-      "conviction_tagline": "Technical + Low-Vol strength in Consumer Staples",
+      "conviction_tagline": "Technical + Low-Vol strength in Consumer Discr.",
       "factor_regime": "NORMAL",
       "raw_factors": {
-        "fwd_pe": 26.476948,
-        "pb": 10.770116,
-        "div_yield": 2.27,
-        "fcf_yield": 0.01080534609424796,
-        "roe": 0.40592998,
-        "margin": 0.28654,
-        "analyst_mean": 4.23077,
+        "fwd_pe": 20.72549,
+        "pb": -581.7078,
+        "div_yield": 2.69,
+        "fcf_yield": 0.028415181657958966,
+        "roe": null,
+        "margin": 0.32377,
+        "analyst_mean": 3.85294,
         "earnings_surprise": null,
-        "mom_12_1": 0.42894553680564473,
-        "mom_6m": 0.18404991142143978,
-        "rel_spy": 0.24442536573357598,
-        "rsi": 32.2557073354609,
-        "high_52w_prox": 0.9457148647660695,
-        "vol_90d": 0.16941515802827212
+        "mom_12_1": null,
+        "mom_6m": null,
+        "rel_spy": 0.07616948223003506,
+        "rsi": 55.24842574879785,
+        "high_52w_prox": 0.9832707368447867,
+        "vol_90d": 0.23048798223758638
       },
       "rationale": [
-        "Strong 12mo momentum vs sector peers (+42.9%)",
-        "High quality: ROE 40.6%",
-        "Analyst consensus: Strong Buy (1.8/5)",
-        "RSI 32 \u2014 ideal entry zone"
-      ],
-      "suggested_pct": 7.0,
-      "suggested_dollar": null,
-      "asset_type": "equity"
-    },
-    {
-      "ticker": "SPG",
-      "name": "Simon Property",
-      "sector_etf": "XLRE",
-      "sector_name": "Real Estate",
-      "conviction": "MEDIUM",
-      "composite_score": 68.0,
-      "factor_scores": {
-        "value": 53.2,
-        "quality": 68.7,
-        "momentum": 73.3,
-        "technical": 94.9,
-        "low_vol": 40.0
-      },
-      "conviction_tagline": "Trend-following setup \u2014 price strength + ideal entry timing",
-      "factor_regime": "NORMAL",
-      "raw_factors": {
-        "fwd_pe": 31.801723,
-        "pb": 17.64509,
-        "div_yield": 4.07,
-        "fcf_yield": 0.03395445387108706,
-        "roe": 1.2519699,
-        "margin": 0.6309,
-        "analyst_mean": 3.52381,
-        "earnings_surprise": null,
-        "mom_12_1": 0.3064273427714612,
-        "mom_6m": 0.07685044952817432,
-        "rel_spy": 0.13722590384031053,
-        "rsi": 38.317241367467815,
-        "high_52w_prox": 0.9503465252393618,
-        "vol_90d": 0.17488227126743291
-      },
-      "rationale": [
-        "Strong 12mo momentum vs sector peers (+30.6%)",
-        "RSI 38 \u2014 ideal entry zone",
-        "Outperforming SPY by +13.7% over 6mo"
-      ],
-      "suggested_pct": 7.0,
-      "suggested_dollar": null,
-      "asset_type": "equity"
-    },
-    {
-      "ticker": "MA",
-      "name": "Mastercard",
-      "sector_etf": "XLF",
-      "sector_name": "Financials",
-      "conviction": "MEDIUM",
-      "composite_score": 65.7,
-      "factor_scores": {
-        "value": 24.7,
-        "quality": 75.3,
-        "momentum": 65.0,
-        "technical": 99.7,
-        "low_vol": 75.0
-      },
-      "conviction_tagline": "Quality breakout \u2014 strong fundamentals + technical timing",
-      "factor_regime": "NORMAL",
-      "raw_factors": {
-        "fwd_pe": 27.719934,
-        "pb": 82.91618,
-        "div_yield": 0.61,
-        "fcf_yield": 0.029731588317769713,
-        "roe": 2.31366,
-        "margin": 0.46732,
-        "analyst_mean": 4.53488,
-        "earnings_surprise": null,
-        "mom_12_1": 0.17014327363814274,
-        "mom_6m": 0.30637744250241417,
-        "rel_spy": 0.36675289681455037,
-        "rsi": 46.870690683671626,
-        "high_52w_prox": 0.947669851364261,
-        "vol_90d": 0.2174483268979221
-      },
-      "rationale": [
-        "High quality: ROE 231.4%",
-        "Analyst consensus: Strong Buy (1.5/5)",
-        "RSI 47 \u2014 ideal entry zone",
-        "Outperforming SPY by +36.7% over 6mo"
+        "Near 52-week high (98.3%) \u2014 breakout zone",
+        "RSI 55 \u2014 ideal entry zone",
+        "Outperforming SPY by +7.6% over 6mo"
       ],
       "suggested_pct": 7.0,
       "suggested_dollar": null,
@@ -443,78 +359,162 @@
       "name": "AbbVie",
       "sector_etf": "XLV",
       "sector_name": "Health Care",
-      "conviction": "MEDIUM",
-      "composite_score": 65.1,
+      "conviction": "LOW",
+      "composite_score": 62.0,
       "factor_scores": {
         "value": 62.4,
         "quality": 64.7,
-        "momentum": 51.7,
-        "technical": 82.7,
+        "momentum": 41.7,
+        "technical": 82.2,
         "low_vol": 85.0
       },
       "conviction_tagline": "Low-Vol + Technical strength in Health Care",
       "factor_regime": "NORMAL",
       "raw_factors": {
-        "fwd_pe": 17.371708,
-        "pb": -108.65022,
+        "fwd_pe": 17.297712,
+        "pb": -108.18743,
         "div_yield": 2.41,
-        "fcf_yield": 0.03552903806654597,
+        "fcf_yield": 0.0356810175993986,
         "roe": null,
         "margin": 0.15666,
         "analyst_mean": 4.3,
         "earnings_surprise": null,
-        "mom_12_1": 0.3337677052023609,
-        "mom_6m": 0.29008984704929786,
-        "rel_spy": 0.35046530136143406,
-        "rsi": 24.562873558393846,
-        "high_52w_prox": 0.9379912242144605,
-        "vol_90d": 0.21257924856906285
+        "mom_12_1": null,
+        "mom_6m": null,
+        "rel_spy": 0.35091207901057164,
+        "rsi": 23.827221917220157,
+        "high_52w_prox": 0.9342280535490608,
+        "vol_90d": 0.21366769180443462
       },
       "rationale": [
-        "RSI 25 \u2014 ideal entry zone",
-        "Outperforming SPY by +35.0% over 6mo"
+        "RSI 24 \u2014 ideal entry zone",
+        "Outperforming SPY by +35.1% over 6mo"
       ],
-      "suggested_pct": 7.0,
+      "suggested_pct": 4.0,
       "suggested_dollar": null,
       "asset_type": "equity"
     },
     {
-      "ticker": "MSFT",
-      "name": "Microsoft",
-      "sector_etf": "XLK",
-      "sector_name": "Technology",
-      "conviction": "MEDIUM",
-      "composite_score": 64.7,
+      "ticker": "NEM",
+      "name": "Newmont",
+      "sector_etf": "XLB",
+      "sector_name": "Materials",
+      "conviction": "LOW",
+      "composite_score": 59.9,
       "factor_scores": {
-        "value": 37.7,
-        "quality": 60.4,
-        "momentum": 68.5,
-        "technical": 88.0,
-        "low_vol": 82.6
+        "value": 64.7,
+        "quality": 76.7,
+        "momentum": 41.7,
+        "technical": 73.9,
+        "low_vol": 41.7
       },
-      "conviction_tagline": "Technical + Low-Vol strength in Technology",
+      "conviction_tagline": "Quality breakout \u2014 strong fundamentals + technical timing",
       "factor_regime": "NORMAL",
       "raw_factors": {
-        "fwd_pe": 17.520292,
-        "pb": 6.70042,
-        "div_yield": 0.92,
-        "fcf_yield": 0.0009498348648258299,
-        "roe": 0.34221,
-        "margin": 0.41169998,
-        "analyst_mean": 4.65517,
+        "fwd_pe": 10.369468,
+        "pb": 3.0128057,
+        "div_yield": 1.01,
+        "fcf_yield": 0.08548157598954313,
+        "roe": 0.27259,
+        "margin": 0.34729,
+        "analyst_mean": 4.33333,
         "earnings_surprise": null,
-        "mom_12_1": 0.0978395641969445,
-        "mom_6m": 0.12449014257453306,
-        "rel_spy": 0.18486559688666926,
-        "rsi": 23.14323306212127,
-        "high_52w_prox": 0.7651672356901504,
-        "vol_90d": 0.2905194524272797
+        "mom_12_1": null,
+        "mom_6m": null,
+        "rel_spy": 0.04578922862264512,
+        "rsi": 54.931871606686705,
+        "high_52w_prox": 0.8118769805586679,
+        "vol_90d": 0.47319180965877494
       },
       "rationale": [
-        "RSI 23 \u2014 ideal entry zone",
-        "Outperforming SPY by +18.5% over 6mo"
+        "High quality: ROE 27.3%",
+        "Analyst consensus: Strong Buy (1.7/5)"
       ],
-      "suggested_pct": 7.0,
+      "suggested_pct": 4.0,
+      "suggested_dollar": null,
+      "asset_type": "equity"
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard",
+      "sector_etf": "XLF",
+      "sector_name": "Financials",
+      "conviction": "LOW",
+      "composite_score": 58.7,
+      "factor_scores": {
+        "value": 24.7,
+        "quality": 75.3,
+        "momentum": 41.7,
+        "technical": 99.7,
+        "low_vol": 75.0
+      },
+      "conviction_tagline": "Quality breakout \u2014 strong fundamentals + technical timing",
+      "factor_regime": "NORMAL",
+      "raw_factors": {
+        "fwd_pe": 27.627537,
+        "pb": 82.6398,
+        "div_yield": 0.61,
+        "fcf_yield": 0.029831024693909605,
+        "roe": 2.31366,
+        "margin": 0.46732,
+        "analyst_mean": 4.53488,
+        "earnings_surprise": null,
+        "mom_12_1": null,
+        "mom_6m": null,
+        "rel_spy": 0.3681020753684282,
+        "rsi": 45.768975031215746,
+        "high_52w_prox": 0.9445699360835058,
+        "vol_90d": 0.21850728520659157
+      },
+      "rationale": [
+        "High quality: ROE 231.4%",
+        "Analyst consensus: Strong Buy (1.5/5)",
+        "RSI 46 \u2014 ideal entry zone",
+        "Outperforming SPY by +36.8% over 6mo"
+      ],
+      "suggested_pct": 4.0,
+      "suggested_dollar": null,
+      "asset_type": "equity"
+    },
+    {
+      "ticker": "KO",
+      "name": "Coca-Cola",
+      "sector_etf": "XLP",
+      "sector_name": "Consumer Staples",
+      "conviction": "LOW",
+      "composite_score": 58.5,
+      "factor_scores": {
+        "value": 30.3,
+        "quality": 73.3,
+        "momentum": 41.7,
+        "technical": 86.9,
+        "low_vol": 85.7
+      },
+      "conviction_tagline": "Technical + Low-Vol strength in Consumer Staples",
+      "factor_regime": "NORMAL",
+      "raw_factors": {
+        "fwd_pe": 26.41186,
+        "pb": 10.74364,
+        "div_yield": 2.27,
+        "fcf_yield": 0.010831974296363366,
+        "roe": 0.40592998,
+        "margin": 0.28654,
+        "analyst_mean": 4.23077,
+        "earnings_surprise": null,
+        "mom_12_1": null,
+        "mom_6m": null,
+        "rel_spy": 0.24713699678178502,
+        "rsi": 31.03920363101099,
+        "high_52w_prox": 0.943390042362882,
+        "vol_90d": 0.1694485769328685
+      },
+      "rationale": [
+        "High quality: ROE 40.6%",
+        "Analyst consensus: Strong Buy (1.8/5)",
+        "RSI 31 \u2014 ideal entry zone",
+        "Outperforming SPY by +24.7% over 6mo"
+      ],
+      "suggested_pct": 4.0,
       "suggested_dollar": null,
       "asset_type": "equity"
     },
@@ -523,80 +523,80 @@
       "name": "Visa",
       "sector_etf": "XLF",
       "sector_name": "Financials",
-      "conviction": "MEDIUM",
-      "composite_score": 64.7,
+      "conviction": "LOW",
+      "composite_score": 58.2,
       "factor_scores": {
         "value": 23.5,
         "quality": 74.0,
-        "momentum": 63.3,
+        "momentum": 41.7,
         "technical": 100.0,
         "low_vol": 75.0
       },
       "conviction_tagline": "Technical + Low-Vol strength in Financials",
       "factor_regime": "NORMAL",
       "raw_factors": {
-        "fwd_pe": 24.404623,
-        "pb": 21.824228,
+        "fwd_pe": 24.331987,
+        "pb": 21.759274,
         "div_yield": 0.73,
-        "fcf_yield": 0.0269070890583638,
+        "fcf_yield": 0.02698741059571055,
         "roe": 0.63507,
         "margin": 0.51203996,
         "analyst_mean": 4.52381,
         "earnings_surprise": null,
-        "mom_12_1": 0.2390526083762201,
-        "mom_6m": 0.270833006902653,
-        "rel_spy": 0.3312084612147892,
-        "rsi": 51.290289974930495,
-        "high_52w_prox": 0.9512985343275906,
-        "vol_90d": 0.21674400582527725
+        "mom_12_1": null,
+        "mom_6m": null,
+        "rel_spy": 0.3330485586340718,
+        "rsi": 50.23201744749809,
+        "high_52w_prox": 0.9484671982188595,
+        "vol_90d": 0.21778054496293747
       },
       "rationale": [
         "High quality: ROE 63.5%",
         "Analyst consensus: Strong Buy (1.5/5)",
-        "RSI 51 \u2014 ideal entry zone",
-        "Outperforming SPY by +33.1% over 6mo"
+        "RSI 50 \u2014 ideal entry zone",
+        "Outperforming SPY by +33.3% over 6mo"
       ],
-      "suggested_pct": 7.0,
+      "suggested_pct": 4.0,
       "suggested_dollar": null,
       "asset_type": "equity"
     },
     {
-      "ticker": "DUK",
-      "name": "Duke Energy",
-      "sector_etf": "XLU",
-      "sector_name": "Utilities",
-      "conviction": "MEDIUM",
-      "composite_score": 64.0,
+      "ticker": "CVX",
+      "name": "Chevron",
+      "sector_etf": "XLE",
+      "sector_name": "Energy",
+      "conviction": "LOW",
+      "composite_score": 57.2,
       "factor_scores": {
-        "value": 65.2,
-        "quality": 48.0,
-        "momentum": 63.3,
-        "technical": 93.1,
-        "low_vol": 60.0
+        "value": 52.6,
+        "quality": 64.3,
+        "momentum": 41.7,
+        "technical": 83.0,
+        "low_vol": 57.1
       },
-      "conviction_tagline": "Technical + Value strength in Utilities",
+      "conviction_tagline": "Quality breakout \u2014 strong fundamentals + technical timing",
       "factor_regime": "NORMAL",
       "raw_factors": {
-        "fwd_pe": 17.481737,
-        "pb": 1.7989504,
-        "div_yield": 3.43,
-        "fcf_yield": -0.0615724758834205,
-        "roe": 0.10099,
-        "margin": 0.16158001,
-        "analyst_mean": 3.86957,
+        "fwd_pe": 11.603293,
+        "pb": 1.9220612,
+        "div_yield": 3.62,
+        "fcf_yield": 0.06973962413242552,
+        "roe": 0.13853,
+        "margin": 0.11873999,
+        "analyst_mean": 4.33333,
         "earnings_surprise": null,
-        "mom_12_1": 0.15778811345458954,
-        "mom_6m": 0.03172481899618518,
-        "rel_spy": 0.09210027330832138,
-        "rsi": 24.711795526855255,
-        "high_52w_prox": 0.949345541442269,
-        "vol_90d": 0.16841022810980155
+        "mom_12_1": null,
+        "mom_6m": null,
+        "rel_spy": 0.1623714362761023,
+        "rsi": 23.748842877422078,
+        "high_52w_prox": 0.8195040096567012,
+        "vol_90d": 0.25273770306972987
       },
       "rationale": [
-        "RSI 25 \u2014 ideal entry zone",
-        "Outperforming SPY by +9.2% over 6mo"
+        "RSI 24 \u2014 ideal entry zone",
+        "Outperforming SPY by +16.2% over 6mo"
       ],
-      "suggested_pct": 7.0,
+      "suggested_pct": 4.0,
       "suggested_dollar": null,
       "asset_type": "equity"
     },
@@ -605,38 +605,38 @@
       "name": "Lockheed",
       "sector_etf": "XLI",
       "sector_name": "Industrials",
-      "conviction": "MEDIUM",
-      "composite_score": 63.4,
+      "conviction": "LOW",
+      "composite_score": 57.1,
       "factor_scores": {
         "value": 47.2,
         "quality": 59.2,
-        "momentum": 62.5,
+        "momentum": 41.7,
         "technical": 94.2,
         "low_vol": 62.5
       },
-      "conviction_tagline": "Trend-following setup \u2014 price strength + ideal entry timing",
+      "conviction_tagline": "Technical + Low-Vol strength in Industrials",
       "factor_regime": "NORMAL",
       "raw_factors": {
-        "fwd_pe": 17.762688,
-        "pb": 13.533095,
+        "fwd_pe": 17.646288,
+        "pb": 13.444413,
         "div_yield": 2.36,
-        "fcf_yield": 0.04127495940170505,
+        "fcf_yield": 0.041547217681545574,
         "roe": 0.8019,
         "margin": 0.082320005,
         "analyst_mean": 3.88462,
         "earnings_surprise": null,
-        "mom_12_1": 0.2299410395679573,
-        "mom_6m": 0.12569420935828157,
-        "rel_spy": 0.18606966367041777,
-        "rsi": 54.2549737030397,
-        "high_52w_prox": 0.8913143197814806,
-        "vol_90d": 0.3166934505297998
+        "mom_12_1": null,
+        "mom_6m": null,
+        "rel_spy": 0.18443828441362664,
+        "rsi": 52.33790564482952,
+        "high_52w_prox": 0.9193869924058531,
+        "vol_90d": 0.3185570050703427
       },
       "rationale": [
-        "RSI 54 \u2014 ideal entry zone",
-        "Outperforming SPY by +18.6% over 6mo"
+        "RSI 52 \u2014 ideal entry zone",
+        "Outperforming SPY by +18.4% over 6mo"
       ],
-      "suggested_pct": 7.0,
+      "suggested_pct": 4.0,
       "suggested_dollar": null,
       "asset_type": "equity"
     }
@@ -644,61 +644,61 @@
   "equity_alpha_exit_alerts": [],
   "options_signals": {
     "SPY": {
-      "pcr": 0.376,
-      "signal": "COMPLACENT",
-      "interpretation": "PCR 0.38 \u2014 call-heavy positioning (optimism)"
+      "pcr": 1.149,
+      "signal": "NEUTRAL",
+      "interpretation": "PCR 1.15 \u2014 balanced options positioning"
     },
     "QQQ": {
-      "pcr": 1.493,
-      "signal": "FEARFUL",
-      "interpretation": "PCR 1.49 \u2014 elevated put buying (fear/hedging)"
+      "pcr": 0.963,
+      "signal": "NEUTRAL",
+      "interpretation": "PCR 0.96 \u2014 balanced options positioning"
     }
   },
   "social_sentiment": {
     "BRK-B": {
       "ticker": "BRK-B",
-      "bullish": 6,
-      "bearish": 4,
-      "total_tagged": 10,
-      "score": 0.2,
+      "bullish": 5,
+      "bearish": 6,
+      "total_tagged": 11,
+      "score": -0.091,
       "signal": "NEUTRAL"
     },
     "JPM": {
       "ticker": "JPM",
-      "bullish": 3,
-      "bearish": 5,
-      "total_tagged": 8,
-      "score": -0.25,
-      "signal": "BEARISH"
+      "bullish": 6,
+      "bearish": 3,
+      "total_tagged": 9,
+      "score": 0.333,
+      "signal": "BULLISH"
     },
     "V": {
       "ticker": "V",
-      "bullish": 6,
-      "bearish": 2,
-      "total_tagged": 8,
-      "score": 0.5,
+      "bullish": 7,
+      "bearish": 3,
+      "total_tagged": 10,
+      "score": 0.4,
       "signal": "BULLISH"
     }
   },
   "alpaca_paper": {
-    "equity": 99962.11,
+    "equity": 99962.36,
     "cash": 99891.26,
-    "daily_pnl": -0.27,
-    "daily_pnl_pct": -0.0,
+    "daily_pnl": 0.74,
+    "daily_pnl_pct": 0.0,
     "positions": [
       {
         "symbol": "QQQ",
         "qty": "0.054262303",
-        "current_price": "631.46",
-        "unrealized_pl": "-5.735525",
-        "unrealized_plpc": "-0.14339"
+        "current_price": "635.71",
+        "unrealized_pl": "-5.50491",
+        "unrealized_plpc": "-0.13762"
       },
       {
         "symbol": "SPY",
         "qty": "0.052815181",
-        "current_price": "692.76",
-        "unrealized_pl": "-3.411755",
-        "unrealized_plpc": "-0.08529"
+        "current_price": "693.07",
+        "unrealized_pl": "-3.395383",
+        "unrealized_plpc": "-0.08488"
       }
     ],
     "account_status": "ACTIVE"
